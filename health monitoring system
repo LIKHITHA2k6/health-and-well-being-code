@@ -1,0 +1,48 @@
+#include <stdio.h>
+
+int main() {
+    float temperature;
+    int heartRate, systolicBP, diastolicBP;
+
+    // Input values
+    printf("Enter body temperature (°C): ");
+    scanf("%f", &temperature);
+
+    printf("Enter heart rate (bpm): ");
+    scanf("%d", &heartRate);
+
+    printf("Enter systolic BP: ");
+    scanf("%d", &systolicBP);
+
+    printf("Enter diastolic BP: ");
+    scanf("%d", &diastolicBP);
+
+    // Health analysis
+    printf("\n--- Health Status Report ---\n");
+
+    // Temperature check
+    if (temperature < 36.1)
+        printf("Low body temperature.\n");
+    else if (temperature > 37.5)
+        printf("High body temperature (Fever).\n");
+    else
+        printf("Normal body temperature.\n");
+
+    // Heart rate check
+    if (heartRate < 60)
+        printf("Bradycardia (Low heart rate).\n");
+    else if (heartRate > 100)
+        printf("Tachycardia (High heart rate).\n");
+    else
+        printf("Normal heart rate.\n");
+
+    // Blood pressure check
+    if (systolicBP < 90 || diastolicBP < 60)
+        printf("Low blood pressure.\n");
+    else if (systolicBP > 140 || diastolicBP > 90)
+        printf("High blood pressure.\n");
+    else
+        printf("Normal blood pressure.\n");
+
+    return 0;
+}
